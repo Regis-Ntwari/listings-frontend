@@ -42,6 +42,7 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import { Footer } from '../../components/footer';
+import { useDocumentTitle } from '../../hooks/use_document_title';
 
 const CarDetailPage = () => {
   const [thumbsSwiper, setThumbsSwiper] = useState(null);
@@ -92,6 +93,8 @@ const CarDetailPage = () => {
       reviews: 127
     }
   };
+
+  useDocumentTitle(`${carData.title} - Listings`)
 
   return (
     <Box>

@@ -33,6 +33,7 @@ import SquareFootIcon from "@mui/icons-material/SquareFoot";
 import { motion, AnimatePresence } from "framer-motion";
 import { Footer } from "../../components/footer";
 import { useNavigate } from "react-router-dom";
+import { useDocumentTitle } from "../../hooks/use_document_title";
 
 export default function Home() {
     const [category, setCategory] = useState("all");
@@ -133,6 +134,8 @@ export default function Home() {
         setPriceRange("all");
         setSearch("");
     };
+
+    useDocumentTitle(`Home - Listings`);
 
     const FilterSection = () => (
         <motion.div

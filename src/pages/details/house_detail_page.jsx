@@ -43,6 +43,7 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import { Footer } from '../../components/footer';
+import { useDocumentTitle } from '../../hooks/use_document_title';
 
 const HouseDetailPage = () => {
   const [thumbsSwiper, setThumbsSwiper] = useState(null);
@@ -90,6 +91,8 @@ const HouseDetailPage = () => {
       image: "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150"
     }
   };
+
+  useDocumentTitle(`${houseData.title} - Listings`)
 
   return (
     <Box>

@@ -42,6 +42,7 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import { Footer } from '../../components/footer';
+import { useDocumentTitle } from '../../hooks/use_document_title';
 
 const PlotDetailPage = () => {
   const [thumbsSwiper, setThumbsSwiper] = useState(null);
@@ -94,6 +95,8 @@ const PlotDetailPage = () => {
       type: "Direct Owner"
     }
   };
+
+  useDocumentTitle(`${plotData.title} - Listings`)
 
   return (
     <Box>
